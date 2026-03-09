@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIXELZONE — Jouer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/jouer.css">
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="pixel-grid"></div>
+  <div class="pixel-field" id="pixelField"></div>
+  <div class="scanlines"></div>
+
+  <!-- Curseur -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- ══════════════════════════════
+       NAVBAR
+  ══════════════════════════════ -->
+  <nav class="navbar">
+    <a href="/index.html" class="nav-logo">PIXELZONE</a>
+
+    <ul class="nav-links">
+      <li><a href="/pages/accueil.html#jeux" class="nav-link">Jeux</a></li>
+      <li><a href="/pages/accueil.html#classement" class="nav-link">Classement</a></li>
+      <li><a href="/pages/accueil.html#comment" class="nav-link">Comment ça marche</a></li>
+      <li><a href="/pages/soumettre.html" class="nav-link">Ajouter un jeu</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="/pages/connexion.html" class="btn-nav-outline">Connexion</a>
+      <a href="/pages/inscription.html" class="btn-nav-solid">S'inscrire</a>
+    </div>
+
+    <!-- burger mobile -->
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════
+       GAME INTERFACE
+  ══════════════════════════════ -->
+  <main class="game-container">
+    
+    <!-- Game Side -->
+    <section class="game-main">
+      <div class="game-viewport" id="gameViewport">
+        <div class="game-placeholder">
+           <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.2">
+             <rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4M8 10v4M15 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3-3a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+           </svg>
+           <span id="gameNamePlaceholder">CHARGEMENT DU JEU...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ranking Side -->
+    <aside class="game-sidebar">
+      <h2 class="sidebar-title">
+        <span>🏆</span> TOP 10 RANKING
+      </h2>
+      <div class="ranking-list" id="rankingList">
+        <!-- Will be populated by JS -->
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- ══════════════════════════════
+       RULES MODAL
+  ══════════════════════════════ -->
+  <div class="modal-overlay" id="rulesModal">
+    <div class="modal-content">
+      <span class="modal-tag">// RÈGLES DU JEU</span>
+      <h2 class="modal-title" id="modalGameTitle">SNAKE FEVER</h2>
+      
+      <ul class="rules-list" id="modalRulesList">
+        <!-- Will be populated by JS -->
+      </ul>
+
+      <div class="modal-actions">
+        <button class="btn-skip" id="btnSkip">PASSER</button>
+        <button class="btn-play-now" id="btnPlayNow">C'EST PARTI !</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/script.js"></script>
+  <script src="/js/jouer.js"></script>
+</body>
+</html>
